@@ -1,5 +1,5 @@
 cask "financecopilot-nightly" do
-  version "nightly-5afe374"
+  version "nightly-df81d1d"
   sha256 :no_check
 
   url "https://github.com/marcobazzani/FinanceCopilot/releases/download/latest/FinanceCopilot-macos.dmg"
